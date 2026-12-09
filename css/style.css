@@ -462,3 +462,114 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 /* Warianty */
 .dzien--szeroki { aspect-ratio: 16 / 10; }
 .miejsce__foto--pion img { aspect-ratio: 4 / 5; }
+
+/* =========================================================
+   Harmonogram dnia, karty lokali, bilety, zachody słońca
+   ========================================================= */
+
+.harmonogram { list-style: none; margin: 0; padding: 0; }
+.harmonogram > li { border-bottom: 1px solid var(--line); }
+.harmonogram > li:last-child { border-bottom: 0; }
+.harmonogram .miejsce { border-bottom: 0; }
+
+.czas {
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--serif); font-size: 1.7rem; line-height: 1;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+.czas::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+/* Krótki punkt planu (transfer, lody, piwo, kolacja) */
+.krok { padding: 30px 0 26px; }
+.krok__glowa { display: flex; align-items: center; gap: 14px; }
+.krok__ikona {
+  display: grid; place-items: center; flex: 0 0 auto;
+  width: 46px; height: 46px; border-radius: 50%;
+  background: var(--chip); color: var(--accent-2);
+}
+.krok h3 { font-family: var(--serif); font-size: 1.75rem; line-height: 1.08; }
+.krok p { margin: 12px 0 0; color: var(--ink-2); }
+.krok .etykiety { margin: 14px 0 0; }
+
+.etykieta--koszt { background: var(--ok-bg); color: var(--ok-ink); }
+.etykieta--ustalic { background: var(--warn-bg); color: var(--warn-ink); }
+
+/* Linki do kart lokali */
+.lokale-linki { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.link-lokal {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 44px; padding: 0 14px 0 16px;
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 1.5px var(--line);
+  text-decoration: none; font-weight: 700; font-size: .92rem;
+}
+.link-lokal .i { width: 16px; height: 16px; color: var(--accent); }
+
+/* Podsumowanie dnia w nagłówku */
+.hero__akcje { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* Ramka z uwagą */
+.uwaga-ramka {
+  display: flex; gap: 14px;
+  margin: 26px 0 0; padding: 18px;
+  border-radius: 18px;
+  background: var(--warn-bg); color: var(--warn-ink);
+}
+.uwaga-ramka .i { margin-top: 2px; }
+.uwaga-ramka p { margin: 0; }
+.uwaga-ramka strong { display: block; }
+
+/* Karty lokali */
+.lokale { display: grid; gap: 14px; }
+.lokal {
+  padding: 20px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line);
+  scroll-margin-top: 16px;
+}
+.lokal:target { box-shadow: inset 0 0 0 2px var(--accent); }
+.lokal__rola { font-size: .75rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.lokal h3 { font-family: var(--serif); font-size: 1.9rem; line-height: 1.05; margin: 6px 0 12px; }
+.lokal__fakty { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; color: var(--ink-2); }
+.lokal__fakty li { display: flex; gap: 10px; align-items: flex-start; }
+.lokal__fakty .i { width: 18px; height: 18px; margin-top: 4px; color: var(--muted); }
+.lokal__fakty a { font-weight: 700; }
+.ocena { display: inline-flex; align-items: center; gap: 4px; font-weight: 800; color: var(--ink); }
+.ocena .i { color: #d99a1e; fill: #d99a1e; margin: 0; }
+.lokal__akcje { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 16px; }
+.lokal__akcje .btn { min-height: 50px; padding: 0 14px; font-size: .95rem; }
+.lokal__akcje .btn:only-child { grid-column: 1 / -1; }
+.lokal__uwaga { margin: 12px 0 0; font-size: .95rem; color: var(--muted); }
+
+/* Lista biletów, zachodów słońca i spraw do ustalenia */
+.tabela { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.tabela li { display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tabela__nazwa { font-family: var(--serif); font-size: 1.45rem; line-height: 1.15; }
+.tabela__cena { font-weight: 800; text-align: right; white-space: nowrap; }
+.tabela__opis { grid-column: 1 / -1; color: var(--muted); font-size: .95rem; }
+.suma {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+  margin: 18px 0 0; padding: 18px 20px;
+  border-radius: 18px; background: var(--btn-bg); color: var(--btn-ink);
+}
+.suma strong { font-family: var(--serif); font-weight: 400; font-size: 1.8rem; white-space: nowrap; }
+
+.zachody { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.zachody li { padding: 18px; border-radius: 18px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+.zachody .dzien-nazwa { font-size: .75rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.zachody strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 1.5rem; line-height: 1.15; margin: 4px 0 6px; }
+.zachody p { margin: 0; color: var(--ink-2); }
+
+.do-ustalenia { list-style: none; margin: 0; padding: 0; }
+.do-ustalenia li { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.do-ustalenia li::before {
+  content: ""; flex: 0 0 auto; width: 22px; height: 22px; margin-top: 2px;
+  border-radius: 6px; box-shadow: inset 0 0 0 2px var(--muted);
+}
+
+.ostrzezenie { color: var(--muted); font-size: .95rem; }
+
+.ekipy--2 { grid-template-columns: 1fr 1fr; }
+.blok--odstep { margin-top: 18px; }
