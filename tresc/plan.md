@@ -32,7 +32,7 @@
 | 15:45 | Zameldowanie | |
 | 16:15 | Błękitny Meczet | bezpłatnie |
 | 17:00 | Hipodrom | bezpłatnie |
-| 17:30 | Lody Bena Dondurma; alternatywa z piwem: Chimney Bistro Pub lub Terrace 34 | lody ok. 100 TL (≈ 2 €) |
+| 17:30 | Kebsik i browarek: Khorasani Restaurant (kebab + piwo); samo piwo: Chimney Bistro Pub lub Terrace 34 | |
 | 18:00 | Park Sultanahmet i Arasta (do 18:45) | bezpłatnie |
 | 18:45–19:45 | Taras Loti Roof Lounge, zachód słońca ok. 19:45 | piwo ok. 250 TL (≈ 5 €), szacunek |
 | 20:00 | Kolacja (np. Al Kaşık, czynny do 24:00) | |
@@ -47,7 +47,7 @@ Alternatywa na zachód słońca: Seven Hills Restaurant.
 | 10:45 | Topkapı + Harem; wyjście ok. 13:15 | ok. 55 € (2750 TL) |
 | 13:15 | Obiad w Al Kaşık Lokantası; alternatywa: Selim Usta Köftecisi | Selim Usta ok. 600 TL (≈ 12 €) |
 | 14:30 | Cysterna Bazyliki | ok. 20–30 € |
-| 15:30 | Lody Bena; alternatywa z piwem: Terrace 34 | lody ok. 100 TL (≈ 2 €) |
+| 15:30 | Kebsik i browarek: Şeyhmuz Kebap Salonu (Çemberlitaş); piwo: Terrace 34 lub Khorasani | kebab ok. 400–1200 TL wg Google |
 | 16:15–16:30 | Park Gülhane | bezpłatnie |
 | 16:45 | Tramwaj T1 do Beyazıt, podejście pod górę | bilet Istanbulkart |
 | 17:30–18:30 | Taras przy Meczecie Sulejmana (Süleymaniye), złote światło | bezpłatnie |
@@ -107,7 +107,8 @@ Ocena = Google. Ceny orientacyjne, na osobę.
 
 | Lokal | Rola w planie | Adres | Telefon | Ocena | Godziny / cena | Strona po angielsku |
 | --- | --- | --- | --- | --- | --- | --- |
-| Bena Dondurma | lody (czw, pt) | | +90 212 520 54 40 | | do 19:00, zamknięte w niedzielę; ok. 100 TL (≈ 2 €) za dwie gałki | brak |
+| Khorasani Restaurant | kebsik i browarek (czw) | Ticarethane Sk. 9/b, Alemdar | +90 212 512 12 27 | 4.7 (ok. 2,9 tys.) | do 02:00; piwo wg opinii [do weryfikacji] | https://khorasanikebab.com |
+| Şeyhmuz Kebap Salonu | kebsik (pt) | Atik Alipaşa Medresesi Sk. 4/A, Çemberlitaş | +90 212 526 16 13 | 4.3 (ok. 1 tys.) | 9:00–18:30, zamknięte w niedzielę; ok. 400–1200 TL na osobę | brak |
 | Chimney Bistro Pub | piwo (czw) | Soğuk Çeşme Sk. 1 | +90 546 420 37 46 | 4.4 | happy hour 17:00–22:00 | brak |
 | Terrace 34 | piwo (czw, pt) | Piyerloti Cad. 10 | +90 537 359 93 13 | 4.6 (ok. 90 opinii) | czynny 24 h | brak |
 | Al Kaşık Lokantası | obiad (pt), kolacja (czw) | Mimar Mehmetağa Cd. 6 | +90 533 624 65 02 | 4.9 | do 24:00 | brak |
