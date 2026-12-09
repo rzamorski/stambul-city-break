@@ -3,11 +3,14 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Content-Type-Options: nosniff
 
+# Style i skrypty: przeglądarka zawsze sprawdza, czy jest nowsza wersja
+# (dzięki ETag zwykle dostaje krótkie „bez zmian”, więc to tanie przy słabym internecie).
 /css/*
-  Cache-Control: public, max-age=3600
+  Cache-Control: public, max-age=0, must-revalidate
 
 /js/*
-  Cache-Control: public, max-age=3600
+  Cache-Control: public, max-age=0, must-revalidate
 
+# Zdjęcia zmieniają się rzadko; nowe zdjęcie = nowa nazwa pliku.
 /img/*
   Cache-Control: public, max-age=604800
