@@ -5,7 +5,7 @@
 
 // >>> USTAW TUTAJ DATĘ PIERWSZEGO DNIA WYJAZDU (RRRR-MM-DD), np. "2027-04-15".
 // Dopóki jest null, strona pokazuje „Termin: do ustalenia”.
-const WYJAZD = { start: null, dni: 4 };
+const WYJAZD = { start: "2027-04-15", dni: 4 };
 
 (function () {
   "use strict";
