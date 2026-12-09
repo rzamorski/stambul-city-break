@@ -1,0 +1,18 @@
+# Dane prywatne grupy: nigdy do repozytorium
+prywatne/
+uczestnicy*
+rezerwacje*
+*.xlsx
+*.xls
+*.csv
+*.pdf
+
+# Pliki systemowe i edytorów
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Lokalne ustawienia Claude Code
+.claude/settings.local.json
