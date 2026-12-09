@@ -16,6 +16,8 @@
 - Termin: czwartek 15.04.2027 – niedziela 18.04.2027.
 - Przylot: czwartek, lądowanie ok. 12:55.
 - Powrót: niedziela, lot o 18:15; wyjazd na lotnisko ok. 12:45.
+- Hotel: Aprilis Hotel – Special Category, Peykhane Sok. No: 4, Çemberlitaş / Sultanahmet, Fatih, 34122 Stambuł; tel. +90 212 511 89 00. Zameldowanie od 14:00, wymeldowanie do 12:00 (wg potwierdzenia rezerwacji, 11.2026).
+- Hotel jest punktem startowym tras „Cała trasa w Mapach” na każdy dzień.
 - Śniadania w hotelu są opłacone.
 - Transport w mieście: tramwaj T1 (Istanbulkart), pieszo; transfer z lotniska i na lotnisko minibusem dla grupy.
 
