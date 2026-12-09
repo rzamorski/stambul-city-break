@@ -20,12 +20,12 @@ Stan na: 12.2026. Harmonogram, bilety i zachody słońca są w `plan.md`.
 
 ## Transport
 - **Istanbulkart**: karta miejska do tramwaju, metra, autobusów i promów; jedną kartą płaci kilka osób; automaty przy przystankach [ceny i zasady do weryfikacji]
-- **Tramwaj T1**: Sultanahmet, Gülhane, Sirkeci, Eminönü, Beyazıt, Karaköy; przy 14 osobach dzielimy się na dwie części
+- **Tramwaj T1**: Sultanahmet, Gülhane, Sirkeci, Eminönü, Beyazıt, Karaköy; przy 13 osobach dzielimy się na dwie części
 - **Transfery**: minibus dla całej grupy, przewoźnik do ustalenia
-- **Taksówki**: przy 14 osobach to 4 auta; najlepiej przez aplikację (np. BiTaksi) [do weryfikacji]
+- **Taksówki**: przy 13 osobach to 4 auta; najlepiej przez aplikację (np. BiTaksi) [do weryfikacji]
 
 ## Rezerwacje
-- Stoliki dla 14 osób: Al Kaşık (czwartek), taras na zachód słońca, obiad w sobotę
+- Stoliki dla 13 osób: Al Kaşık (czwartek), taras na zachód słońca, obiad w sobotę
 - BEZ numerów rezerwacji i nazwisk
 
 ## Podział na ekipy

@@ -1,6 +1,6 @@
 # Stambuł 15–18 kwietnia 2027: plan wyjazdu grupowego
 
-Źródło prawdy dla harmonogramu, lokali, biletów i punktów widokowych (stan na: 12.2026). Język treści: polski. Grupa: ok. 14 osób. Wszystkie ceny są podane na jedną osobę. Przelicznik: 1 € ≈ 50 TL (orientacyjnie). Zachód słońca w połowie kwietnia: ok. 19:45.
+Źródło prawdy dla harmonogramu, lokali, biletów i punktów widokowych (stan na: 12.2026). Język treści: polski. Grupa: 13 osób. Wszystkie ceny są podane na jedną osobę. Przelicznik: 1 € ≈ 50 TL (orientacyjnie). Zachód słońca w połowie kwietnia: ok. 19:45.
 
 ## Uwagi do strony
 
@@ -99,7 +99,7 @@ Uwaga: Wielki Bazar jest w niedzielę zamknięty.
 
 Suma biletów wstępu: ok. 130–140 € na osobę (bez rejsu i transferów).
 
-Rezerwacje stolików dla 14 osób (telefonicznie): Al Kaşık, taras (Loti Roof Lounge lub Seven Hills), obiad w sobotę. Ustal miejsca spotkań i podziel grupę na dwie części w tramwaju T1.
+Rezerwacje stolików dla 13 osób (telefonicznie): Al Kaşık, taras (Loti Roof Lounge lub Seven Hills), obiad w sobotę. Ustal miejsca spotkań i podziel grupę na dwie części w tramwaju T1.
 
 ## Lokale gastronomiczne
 
@@ -128,7 +128,7 @@ Uwagi: oceny Google w Sultanahmet mogą być zawyżone. Wokół Balkan Lokantas�
 
 ## Punkty widokowe i zachód słońca
 
-- Czwartek: taras Loti Roof Lounge (alternatywa: Seven Hills), 18:45–19:45. Rezerwacja dla 14 osób na ok. 18:45, najlepiej przy balustradzie.
+- Czwartek: taras Loti Roof Lounge (alternatywa: Seven Hills), 18:45–19:45. Rezerwacja dla 13 osób na ok. 18:45, najlepiej przy balustradzie.
 - Piątek: taras przy Meczecie Sulejmana, 17:30–18:30; wstęp bezpłatny, meczet czynny wg Google do ok. 19:30 z przerwami na modlitwy.
 - Sobota: most Galata i Eminönü, 19:00–19:45 (wariant A, bezpłatnie); wariant B: wieża Galata na ok. 19:00 (ok. 30 €).
 - Odpada: Pierre Loti (Eyüp) i Çamlıca (strona azjatycka) to zbyt duży objazd dla grupy.

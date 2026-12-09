@@ -1,7 +1,7 @@
 # Stambuł city break: strona dla grupy
 
 ## Cel projektu
-Prosta ale nowoczesna strona internetowa z planem 4-dniowego wyjazdu do Stambułu dla ok. 14 osób.
+Prosta ale nowoczesna strona internetowa z planem 4-dniowego wyjazdu do Stambułu dla 13 osób.
 Odbiorcy: znajomi z grupy, którzy będą otwierać ją głównie na telefonie, w trakcie zwiedzania.
 
 ## Zawartość strony
