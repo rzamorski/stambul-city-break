@@ -16,7 +16,7 @@
 </head>
 <body>
 
-<header class="hero hero--dzien">
+<header class="hero hero--dzien hero--plan">
   <img class="hero__foto" src="img/karakoy-800.webp"
        srcset="img/karakoy-800.webp 800w, img/karakoy-1400.webp 1400w" sizes="100vw"
        alt="Nabrzeże dzielnicy Karaköy" fetchpriority="high">
@@ -36,6 +36,67 @@
 </header>
 
 <main class="wrap">
+  <nav class="spis" aria-labelledby="h-spis">
+    <h2 class="eyebrow" id="h-spis">Plan dnia</h2>
+    <ol class="spis__lista">
+      <li><a href="#wielki-bazar" class="spis--miejsce">
+        <span class="spis__czas">9:00</span>
+        <span class="spis__nazwa">Wielki Bazar</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#bazar-egipski" class="spis--miejsce">
+        <span class="spis__czas">11:00</span>
+        <span class="spis__nazwa">Bazar Egipski</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#rustem-pasza" class="spis--miejsce">
+        <span class="spis__czas">zaraz obok</span>
+        <span class="spis__nazwa">Meczet Rüstema Paszy</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-4">
+        <span class="spis__czas">13:00</span>
+        <span class="spis__nazwa">Obiad w Balkan Lokantası Sirkeci</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-5">
+        <span class="spis__czas">14:00</span>
+        <span class="spis__nazwa">Baklawa w Hafız Mustafa 1864</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#rejs-bosfor" class="spis--miejsce">
+        <span class="spis__czas">14:30</span>
+        <span class="spis__nazwa">Rejs po Bosforze</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-7">
+        <span class="spis__czas">16:15</span>
+        <span class="spis__nazwa">Baklawa w Karaköy Güllüoğlu</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#wieza-galata" class="spis--miejsce">
+        <span class="spis__czas">16:45</span>
+        <span class="spis__nazwa">Wieża Galata</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-9">
+        <span class="spis__czas">18:00–18:45</span>
+        <span class="spis__nazwa">Piwo w Taproomx lub Sponeck Beerhouse</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#most-galata" class="spis--miejsce">
+        <span class="spis__czas">19:00–19:45</span>
+        <span class="spis__nazwa">Most Galata i Eminönü</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-11">
+        <span class="spis__czas">19:45</span>
+        <span class="spis__nazwa">Balık ekmek w Eminönü</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+    </ol>
+  </nav>
+
   <ol class="harmonogram">
   <li>
   <article class="miejsce" id="wielki-bazar">
@@ -146,7 +207,7 @@
   </article>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-4">
     <div class="czas">13:00</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#sztucce"/></svg></span><h3>Obiad w Balkan Lokantası Sirkeci</h3></div>
     <p>Domowa kuchnia turecka, wybiera się dania z lady. Alternatywy: Narin Lokantası, Özen Lokanta.</p>
@@ -155,7 +216,7 @@
   </div>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-5">
     <div class="czas">14:00</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#torba"/></svg></span><h3>Baklawa w Hafız Mustafa 1864</h3></div>
     <p>Alternatywa z piwem: Molly Malone's Pub Sirkeci.</p>
@@ -201,7 +262,7 @@
   </article>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-7">
     <div class="czas">16:15</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#torba"/></svg></span><h3>Baklawa w Karaköy Güllüoğlu</h3></div>
     <p>Alternatywa z piwem: The Wolf Irish Pub Karaköy.</p>
@@ -250,7 +311,7 @@
   </article>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-9">
     <div class="czas">18:00–18:45</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#kufel"/></svg></span><h3>Piwo w Taproomx lub Sponeck Beerhouse</h3></div>
     <p>Dwa lokale z piwem rzemieślniczym w okolicy wieży.</p>
@@ -295,7 +356,7 @@
   </article>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-11">
     <div class="czas">19:45</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#sztucce"/></svg></span><h3>Balık ekmek w Eminönü</h3></div>
     <p>Kanapka z grillowaną rybą przy nabrzeżu. Potem powrót tramwajem T1 (ok. 20:30).</p>

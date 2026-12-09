@@ -16,7 +16,7 @@
 </head>
 <body>
 
-<header class="hero hero--dzien">
+<header class="hero hero--dzien hero--plan">
   <img class="hero__foto" src="img/topkapi-800.webp"
        srcset="img/topkapi-800.webp 800w, img/topkapi-1000.webp 1000w" sizes="100vw"
        alt="Zdobiona brama w Pałacu Topkapı" fetchpriority="high">
@@ -36,6 +36,57 @@
 </header>
 
 <main class="wrap">
+  <nav class="spis" aria-labelledby="h-spis">
+    <h2 class="eyebrow" id="h-spis">Plan dnia</h2>
+    <ol class="spis__lista">
+      <li><a href="#hagia-sophia" class="spis--miejsce">
+        <span class="spis__czas">9:00</span>
+        <span class="spis__nazwa">Hagia Sophia</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#topkapi" class="spis--miejsce">
+        <span class="spis__czas">10:45</span>
+        <span class="spis__nazwa">Pałac Topkapı z Haremem</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-3">
+        <span class="spis__czas">13:15</span>
+        <span class="spis__nazwa">Obiad w Al Kaşık Lokantası</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#cysterna" class="spis--miejsce">
+        <span class="spis__czas">14:30</span>
+        <span class="spis__nazwa">Cysterna Bazyliki</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-5">
+        <span class="spis__czas">15:30</span>
+        <span class="spis__nazwa">Lody Bena Dondurma</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#gulhane" class="spis--miejsce">
+        <span class="spis__czas">16:15–16:30</span>
+        <span class="spis__nazwa">Park Gülhane</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-7">
+        <span class="spis__czas">16:45</span>
+        <span class="spis__nazwa">Tramwaj T1 do Beyazıt</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#sulejmanie" class="spis--miejsce">
+        <span class="spis__czas">17:30–18:30</span>
+        <span class="spis__nazwa">Meczet Sulejmana</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-9">
+        <span class="spis__czas">19:00</span>
+        <span class="spis__nazwa">Kolacja w okolicy Süleymaniye</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+    </ol>
+  </nav>
+
   <ol class="harmonogram">
   <li>
   <article class="miejsce" id="hagia-sophia">
@@ -116,7 +167,7 @@
   </article>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-3">
     <div class="czas">13:15</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#sztucce"/></svg></span><h3>Obiad w Al Kaşık Lokantası</h3></div>
     <p>Alternatywa: Selim Usta Köftecisi, klasyczne köfte przy Divanyolu.</p>
@@ -165,7 +216,7 @@
   </article>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-5">
     <div class="czas">15:30</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#lody"/></svg></span><h3>Lody Bena Dondurma</h3></div>
     <p>Alternatywa z piwem: Terrace 34.</p>
@@ -208,7 +259,7 @@
   </article>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-7">
     <div class="czas">16:45</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#tramwaj"/></svg></span><h3>Tramwaj T1 do Beyazıt</h3></div>
     <p>Potem ok. 15 min pod górę do Süleymaniye. W tramwaju dzielimy się na dwie części.</p>
@@ -256,7 +307,7 @@
   </article>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-9">
     <div class="czas">19:00</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#sztucce"/></svg></span><h3>Kolacja w okolicy Süleymaniye</h3></div>
     <p>Miejsce do wyboru, na razie bez propozycji.</p>

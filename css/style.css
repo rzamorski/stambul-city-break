@@ -109,6 +109,8 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
   overflow: hidden;
 }
 .hero--dzien { min-height: 78vh; min-height: 78svh; }
+/* Strony dni: niższy nagłówek, żeby plan dnia był widać od razu */
+.hero--plan { min-height: 0; padding-top: calc(80px + env(safe-area-inset-top)); }
 
 .hero__foto {
   position: absolute; inset: 0; z-index: -2;
@@ -133,6 +135,8 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 
 .hero__tresc { padding-bottom: calc(var(--nav-h) + 34px + env(safe-area-inset-bottom)); }
 .hero--dzien .hero__tresc { padding-bottom: 36px; }
+.hero--plan .hero__tresc { padding-bottom: 26px; }
+.hero--plan .hero__lead { margin-top: 8px; }
 
 .hero h1 {
   font-family: var(--serif);
@@ -573,3 +577,23 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 
 .ekipy--2 { grid-template-columns: 1fr 1fr; }
 .blok--odstep { margin-top: 18px; }
+
+/* ---------- Strona dnia: plan dnia w skrócie ---------- */
+.spis { padding: 36px 0 8px; }
+.spis .eyebrow { margin: 0 0 10px; }
+.spis__lista { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.spis__lista a {
+  display: flex; align-items: center; gap: 12px;
+  min-height: 54px; padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  text-decoration: none; color: var(--muted);
+}
+.spis__czas {
+  flex: 0 0 92px;
+  font-weight: 700; font-size: .9rem; line-height: 1.2;
+  font-variant-numeric: tabular-nums; color: var(--accent);
+}
+.spis__nazwa { flex: 1; min-width: 0; font-size: 1rem; line-height: 1.3; }
+.spis--miejsce .spis__nazwa { font-family: var(--serif); font-size: 1.35rem; line-height: 1.1; color: var(--ink); }
+.spis__strz { flex: 0 0 auto; width: 18px; height: 18px; color: var(--muted); }
+.krok { scroll-margin-top: 12px; }

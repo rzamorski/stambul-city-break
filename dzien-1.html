@@ -16,7 +16,7 @@
 </head>
 <body>
 
-<header class="hero hero--dzien">
+<header class="hero hero--dzien hero--plan">
   <img class="hero__foto" src="img/hagia-sophia-800.webp"
        srcset="img/hagia-sophia-800.webp 800w, img/hagia-sophia-1400.webp 1400w" sizes="100vw"
        alt="Hagia Sophia z minaretami w słoneczny dzień" fetchpriority="high">
@@ -36,23 +36,74 @@
 </header>
 
 <main class="wrap">
+  <nav class="spis" aria-labelledby="h-spis">
+    <h2 class="eyebrow" id="h-spis">Plan dnia</h2>
+    <ol class="spis__lista">
+      <li><a href="#punkt-1">
+        <span class="spis__czas">12:55</span>
+        <span class="spis__nazwa">Lądowanie</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-2">
+        <span class="spis__czas">14:15</span>
+        <span class="spis__nazwa">Transfer minibusem do hotelu</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-3">
+        <span class="spis__czas">15:45</span>
+        <span class="spis__nazwa">Zameldowanie</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#blekitny-meczet" class="spis--miejsce">
+        <span class="spis__czas">16:15</span>
+        <span class="spis__nazwa">Błękitny Meczet</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#hipodrom" class="spis--miejsce">
+        <span class="spis__czas">17:00</span>
+        <span class="spis__nazwa">Hipodrom</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-6">
+        <span class="spis__czas">17:30</span>
+        <span class="spis__nazwa">Lody Bena Dondurma</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#arasta" class="spis--miejsce">
+        <span class="spis__czas">18:00–18:45</span>
+        <span class="spis__nazwa">Park Sultanahmet i bazar Arasta</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-8">
+        <span class="spis__czas">18:45–19:45</span>
+        <span class="spis__nazwa">Zachód słońca na tarasie Loti Roof Lounge</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-9">
+        <span class="spis__czas">20:00</span>
+        <span class="spis__nazwa">Kolacja w Al Kaşık Lokantası</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+    </ol>
+  </nav>
+
   <ol class="harmonogram">
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-1">
     <div class="czas">12:55</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#samolot"/></svg></span><h3>Lądowanie</h3></div>
     <p>Zbieramy się w hali przylotów i razem idziemy do minibusa.</p>
   </div>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-2">
     <div class="czas">14:15</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#bus"/></svg></span><h3>Transfer minibusem do hotelu</h3></div>
     <div class="etykiety"><span class="etykieta etykieta--koszt"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#banknot"/></svg>zależy od przewoźnika</span></div>
   </div>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-3">
     <div class="czas">15:45</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#lozko"/></svg></span><h3>Zameldowanie</h3></div>
     <p>Chwila na rozpakowanie, potem ruszamy pieszo.</p>
@@ -140,7 +191,7 @@
   </article>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-6">
     <div class="czas">17:30</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#lody"/></svg></span><h3>Lody Bena Dondurma</h3></div>
     <p>Alternatywa z piwem: Chimney Bistro Pub lub Terrace 34.</p>
@@ -183,7 +234,7 @@
   </article>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-8">
     <div class="czas">18:45–19:45</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#slonce"/></svg></span><h3>Zachód słońca na tarasie Loti Roof Lounge</h3></div>
     <p>Zachód słońca ok. 19:45 <span class="weryf">do weryfikacji</span>. Stolik dla 14 osób na ok. 18:45, najlepiej przy balustradzie. Alternatywa: Seven Hills Restaurant.</p>
@@ -192,7 +243,7 @@
   </div>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-9">
     <div class="czas">20:00</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#sztucce"/></svg></span><h3>Kolacja w Al Kaşık Lokantası</h3></div>
     <p>Propozycja na pierwszy wieczór; lokal czynny do 24:00. Stolik dla 14 osób rezerwujemy telefonicznie.</p>

@@ -16,7 +16,7 @@
 </head>
 <body>
 
-<header class="hero hero--dzien">
+<header class="hero hero--dzien hero--plan">
   <img class="hero__foto" src="img/sirkeci-800.webp"
        srcset="img/sirkeci-800.webp 800w, img/sirkeci-1400.webp 1400w" sizes="100vw"
        alt="Hala dworca kolejowego Sirkeci" fetchpriority="high">
@@ -36,23 +36,64 @@
 </header>
 
 <main class="wrap">
+  <nav class="spis" aria-labelledby="h-spis">
+    <h2 class="eyebrow" id="h-spis">Plan dnia</h2>
+    <ol class="spis__lista">
+      <li><a href="#punkt-1">
+        <span class="spis__czas">7:30</span>
+        <span class="spis__nazwa">Śniadanie w hotelu</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-2">
+        <span class="spis__czas">8:30–10:00</span>
+        <span class="spis__nazwa">Wolny czas i ostatnie pamiątki</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-3">
+        <span class="spis__czas">10:15</span>
+        <span class="spis__nazwa">Bazar Egipski i lokum w Hafız Mustafa</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-4">
+        <span class="spis__czas">11:15</span>
+        <span class="spis__nazwa">Tramwaj T1</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-5">
+        <span class="spis__czas">11:45</span>
+        <span class="spis__nazwa">Wymeldowanie</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-6">
+        <span class="spis__czas">12:00</span>
+        <span class="spis__nazwa">Simit i kawa przy Hagii Sophii</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+      <li><a href="#punkt-7">
+        <span class="spis__czas">12:45</span>
+        <span class="spis__nazwa">Transfer na lotnisko</span>
+        <svg class="i spis__strz" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg>
+      </a></li>
+    </ol>
+  </nav>
+
   <ol class="harmonogram">
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-1">
     <div class="czas">7:30</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#kawa"/></svg></span><h3>Śniadanie w hotelu</h3></div>
     <div class="etykiety"><span class="etykieta etykieta--koszt"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#banknot"/></svg>wliczone</span></div>
   </div>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-2">
     <div class="czas">8:30–10:00</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#torba"/></svg></span><h3>Wolny czas i ostatnie pamiątki</h3></div>
     <p>Każdy w swoim tempie. Süleymaniye przenieśliśmy na piątek.</p>
   </div>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-3">
     <div class="czas">10:15</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#torba"/></svg></span><h3>Bazar Egipski i lokum w Hafız Mustafa</h3></div>
     <p>Bazar jest czynny w niedzielę; opis w planie soboty.</p>
@@ -60,7 +101,7 @@
   </div>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-4">
     <div class="czas">11:15</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#tramwaj"/></svg></span><h3>Tramwaj T1</h3></div>
     <p>Powrót w okolice hotelu.</p>
@@ -68,20 +109,20 @@
   </div>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-5">
     <div class="czas">11:45</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#lozko"/></svg></span><h3>Wymeldowanie</h3></div>
   </div>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-6">
     <div class="czas">12:00</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#kawa"/></svg></span><h3>Simit i kawa przy Hagii Sophii</h3></div>
     <p>Simit to chrupiący obwarzanek z sezamem, sprzedawany z wózków na każdym rogu.</p>
   </div>
   </li>
   <li>
-  <div class="krok">
+  <div class="krok" id="punkt-7">
     <div class="czas">12:45</div>
     <div class="krok__glowa"><span class="krok__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#bus"/></svg></span><h3>Transfer na lotnisko</h3></div>
     <p>Lot o 18:15.</p>
