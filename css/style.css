@@ -597,3 +597,16 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 .spis--miejsce .spis__nazwa { font-family: var(--serif); font-size: 1.35rem; line-height: 1.1; color: var(--ink); }
 .spis__strz { flex: 0 0 auto; width: 18px; height: 18px; color: var(--muted); }
 .krok { scroll-margin-top: 12px; }
+
+/* Link powrotu do planu dnia przy każdym punkcie */
+.spis { scroll-margin-top: 8px; }
+.czas::after { order: 1; }
+.do-planu {
+  order: 2; flex: 0 0 auto;
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 40px; padding: 0 14px; border-radius: 999px;
+  background: var(--chip); color: var(--ink-2);
+  font-family: var(--sans); font-size: .82rem; font-weight: 700;
+  text-decoration: none;
+}
+.do-planu__ik { width: 16px; height: 16px; transform: rotate(180deg); }
