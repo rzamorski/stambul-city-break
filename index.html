@@ -4,120 +4,161 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#0f2747">
+  <meta name="theme-color" content="#171512">
   <title>Stambuł city break</title>
   <meta name="description" content="Plan 4-dniowego wyjazdu naszej grupy do Stambułu.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🕌%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23b4462c'/%3E%3Ctext x='50' y='73' font-size='68' text-anchor='middle' font-family='Georgia,serif' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="img/sulejmanie-800.webp" imagesrcset="img/sulejmanie-800.webp 800w, img/sulejmanie-1400.webp 1400w" imagesizes="100vw">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;600;700;800&amp;display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header class="hero">
-  <div class="wrap">
-    <span class="hero__eyebrow">City break · 4 dni</span>
+  <img class="hero__foto" src="img/sulejmanie-800.webp"
+       srcset="img/sulejmanie-800.webp 800w, img/sulejmanie-1400.webp 1400w" sizes="100vw"
+       alt="Meczet Sulejmana (Süleymaniye Camii) górujący nad Stambułem" fetchpriority="high">
+  <div class="hero__gora">
+    <span>City break</span>
+    <span>Türkiye</span>
+  </div>
+  <div class="wrap hero__tresc">
+    <span class="eyebrow">Wyjazd grupowy</span>
     <h1>Stambuł</h1>
-    <p class="hero__lead" data-daty-wyjazdu>Termin: do ustalenia</p>
+    <p class="hero__lead">Cztery dni między Europą a&nbsp;Azją.</p>
+    <ul class="hero__meta">
+      <li><svg class="i" aria-hidden="true"><use href="img/ikony.svg#kalendarz"/></svg><span data-daty-wyjazdu>Termin: do ustalenia</span></li>
+      <li><svg class="i" aria-hidden="true"><use href="img/ikony.svg#ludzie"/></svg>ok. 14 osób</li>
+    </ul>
     <div class="status" data-status hidden>
-      <span class="status__ikona" data-status-ikona aria-hidden="true">✈️</span>
+      <span data-status-ikona><svg class="i" aria-hidden="true"><use href="img/ikony.svg#samolot"/></svg></span>
       <span data-status-tekst></span>
     </div>
+    <a class="hero__przewin" href="#plan" aria-label="Przewiń do planu"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#w-dol"/></svg></a>
   </div>
 </header>
 
-<main class="wrap">
+<main>
 
-  <section class="sekcja" aria-labelledby="plan">
-    <h2 id="plan">Plan dzień po dniu</h2>
-    <p class="sekcja__opis">Stuknij w dzień, żeby zobaczyć miejsca w kolejności zwiedzania.</p>
+  <section class="wrap sekcja" aria-label="Wstęp">
+    <p class="wstep">Meczety, bazary, promy na Bosforze i&nbsp;herbata w&nbsp;tulipanowych szklankach. Tu znajdziesz <em>plan dzień po dniu</em>, mapy i&nbsp;wszystko, co przyda się w&nbsp;drodze.</p>
+  </section>
+
+  <section class="wrap sekcja" id="plan" aria-labelledby="h-plan">
+    <div class="sekcja__naglowek">
+      <span class="eyebrow">Program</span>
+      <h2 id="h-plan">Dzień po dniu</h2>
+    </div>
 
     <ol class="dni">
       <li>
-        <a class="dzien-karta" href="dzien-1.html" data-dzien="1">
-          <span class="dzien-karta__nr" aria-hidden="true">1</span>
-          <span class="dzien-karta__tresc">
-            <span class="dzien-karta__data" data-data-dnia="1">Dzień 1</span>
-            <span class="dzien-karta__tytul">Sultanahmet: serce starego miasta</span>
-            <span class="dzien-karta__info">Przykładowa trasa · 2 miejsca</span>
+        <a class="dzien" href="dzien-1.html" data-dzien="1">
+          <img src="img/hagia-sophia-800.webp" alt="Hagia Sophia z minaretami" loading="lazy" width="800" height="534">
+          <span class="dzien__nr" aria-hidden="true">01</span>
+          <span class="dzien__data" data-data-dnia="1">Dzień 1</span>
+          <span class="dzien__dol">
+            <span class="dzien__tytul">Sultanahmet</span>
+            <span class="dzien__info">Serce starego miasta · 2 miejsca
+              <span class="dzien__strzalka" aria-hidden="true"><svg class="i"><use href="img/ikony.svg#strzalka"/></svg></span>
+            </span>
           </span>
-          <span class="dzien-karta__strzalka" aria-hidden="true">›</span>
         </a>
       </li>
       <li>
-        <a class="dzien-karta" href="dzien-2.html" data-dzien="2">
-          <span class="dzien-karta__nr" aria-hidden="true">2</span>
-          <span class="dzien-karta__tresc">
-            <span class="dzien-karta__data" data-data-dnia="2">Dzień 2</span>
-            <span class="dzien-karta__tytul">Plan w przygotowaniu</span>
-            <span class="dzien-karta__info">Wkrótce</span>
+        <a class="dzien" href="dzien-2.html" data-dzien="2">
+          <img src="img/topkapi-800.webp" alt="Zdobiona brama w Pałacu Topkapı" loading="lazy" width="800" height="800">
+          <span class="dzien__nr" aria-hidden="true">02</span>
+          <span class="dzien__data" data-data-dnia="2">Dzień 2</span>
+          <span class="dzien__dol">
+            <span class="dzien__tytul">Wkrótce</span>
+            <span class="dzien__info">Plan w przygotowaniu
+              <span class="dzien__strzalka" aria-hidden="true"><svg class="i"><use href="img/ikony.svg#strzalka"/></svg></span>
+            </span>
           </span>
-          <span class="dzien-karta__strzalka" aria-hidden="true">›</span>
         </a>
       </li>
       <li>
-        <a class="dzien-karta" href="dzien-3.html" data-dzien="3">
-          <span class="dzien-karta__nr" aria-hidden="true">3</span>
-          <span class="dzien-karta__tresc">
-            <span class="dzien-karta__data" data-data-dnia="3">Dzień 3</span>
-            <span class="dzien-karta__tytul">Plan w przygotowaniu</span>
-            <span class="dzien-karta__info">Wkrótce</span>
+        <a class="dzien" href="dzien-3.html" data-dzien="3">
+          <img src="img/ortakoy-800.webp" alt="Wnętrze kopuły meczetu Ortaköy" loading="lazy" width="800" height="500">
+          <span class="dzien__nr" aria-hidden="true">03</span>
+          <span class="dzien__data" data-data-dnia="3">Dzień 3</span>
+          <span class="dzien__dol">
+            <span class="dzien__tytul">Wkrótce</span>
+            <span class="dzien__info">Plan w przygotowaniu
+              <span class="dzien__strzalka" aria-hidden="true"><svg class="i"><use href="img/ikony.svg#strzalka"/></svg></span>
+            </span>
           </span>
-          <span class="dzien-karta__strzalka" aria-hidden="true">›</span>
         </a>
       </li>
       <li>
-        <a class="dzien-karta" href="dzien-4.html" data-dzien="4">
-          <span class="dzien-karta__nr" aria-hidden="true">4</span>
-          <span class="dzien-karta__tresc">
-            <span class="dzien-karta__data" data-data-dnia="4">Dzień 4</span>
-            <span class="dzien-karta__tytul">Plan w przygotowaniu</span>
-            <span class="dzien-karta__info">Wkrótce</span>
+        <a class="dzien" href="dzien-4.html" data-dzien="4">
+          <img src="img/karakoy-800.webp" alt="Nabrzeże dzielnicy Karaköy" loading="lazy" width="800" height="573">
+          <span class="dzien__nr" aria-hidden="true">04</span>
+          <span class="dzien__data" data-data-dnia="4">Dzień 4</span>
+          <span class="dzien__dol">
+            <span class="dzien__tytul">Wkrótce</span>
+            <span class="dzien__info">Plan w przygotowaniu
+              <span class="dzien__strzalka" aria-hidden="true"><svg class="i"><use href="img/ikony.svg#strzalka"/></svg></span>
+            </span>
           </span>
-          <span class="dzien-karta__strzalka" aria-hidden="true">›</span>
         </a>
       </li>
     </ol>
   </section>
 
-  <section class="sekcja" aria-labelledby="szybko">
-    <h2 id="szybko">Pod ręką</h2>
-    <div class="skroty">
-      <a class="skrot" href="praktyczne.html#transport">
-        <span class="skrot__ikona" aria-hidden="true">🚋</span>
-        <span class="skrot__tytul">Transport</span>
-        <span class="sekcja__opis">Istanbulkart, tramwaj, promy</span>
-      </a>
-      <a class="skrot" href="praktyczne.html#ekipy">
-        <span class="skrot__ikona" aria-hidden="true">👥</span>
-        <span class="skrot__tytul">Ekipy</span>
-        <span class="sekcja__opis">Podział na mniejsze grupy</span>
-      </a>
-      <a class="skrot" href="praktyczne.html#pieniadze">
-        <span class="skrot__ikona" aria-hidden="true">💵</span>
-        <span class="skrot__tytul">Pieniądze</span>
-        <span class="sekcja__opis">Waluta i napiwki</span>
-      </a>
-      <a class="skrot" href="praktyczne.html#alarm">
-        <span class="skrot__ikona" aria-hidden="true">🆘</span>
-        <span class="skrot__tytul">Alarm</span>
-        <span class="sekcja__opis">Numery ratunkowe</span>
-      </a>
+  <figure class="panorama">
+    <img src="img/bosfor-zloty-rog-800.webp"
+         srcset="img/bosfor-zloty-rog-800.webp 800w, img/bosfor-zloty-rog-1400.webp 1400w" sizes="100vw"
+         alt="Panorama Złotego Rogu z sylwetkami meczetów" loading="lazy" width="1400" height="605">
+    <figcaption>Złoty Róg (Haliç): zatoka, która dzieli europejską część miasta na pół.</figcaption>
+  </figure>
+
+  <section class="wrap sekcja" aria-labelledby="h-reka">
+    <div class="sekcja__naglowek">
+      <span class="eyebrow">Praktycznie</span>
+      <h2 id="h-reka">Pod ręką</h2>
     </div>
+    <ul class="lista">
+      <li><a href="praktyczne.html#transport">
+        <span class="lista__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#tramwaj"/></svg></span>
+        <span class="lista__tekst"><span class="lista__tytul">Transport</span><span class="lista__opis">Istanbulkart, tramwaj, promy</span></span>
+        <svg class="i strz" aria-hidden="true"><use href="img/ikony.svg#strzalka"/></svg>
+      </a></li>
+      <li><a href="praktyczne.html#ekipy">
+        <span class="lista__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#ludzie"/></svg></span>
+        <span class="lista__tekst"><span class="lista__tytul">Ekipy</span><span class="lista__opis">Podział na mniejsze grupy</span></span>
+        <svg class="i strz" aria-hidden="true"><use href="img/ikony.svg#strzalka"/></svg>
+      </a></li>
+      <li><a href="praktyczne.html#pieniadze">
+        <span class="lista__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#banknot"/></svg></span>
+        <span class="lista__tekst"><span class="lista__tytul">Pieniądze</span><span class="lista__opis">Waluta i napiwki</span></span>
+        <svg class="i strz" aria-hidden="true"><use href="img/ikony.svg#strzalka"/></svg>
+      </a></li>
+      <li><a href="praktyczne.html#alarm">
+        <span class="lista__ikona"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#kolo"/></svg></span>
+        <span class="lista__tekst"><span class="lista__tytul">Alarm</span><span class="lista__opis">Numery ratunkowe</span></span>
+        <svg class="i strz" aria-hidden="true"><use href="img/ikony.svg#strzalka"/></svg>
+      </a></li>
+    </ul>
   </section>
 
-  <p class="stopka">Strona tylko dla naszej grupy. Prosimy nie udostępniać dalej.</p>
+  <footer class="wrap stopka">
+    <span class="serif">İyi yolculuklar!</span>
+    Strona tylko dla naszej grupy, prosimy nie udostępniać dalej.<br>
+    <a href="praktyczne.html#zdjecia">Zdjęcia: Wikimedia Commons, autorzy i licencje</a>
+  </footer>
 </main>
 
 <nav class="nav" aria-label="Nawigacja">
   <ul>
-    <li><a href="index.html" aria-current="page"><span class="nav__ikona" aria-hidden="true">⌂</span>Start</a></li>
-    <li><a href="dzien-1.html"><span class="nav__ikona" aria-hidden="true">1</span>Dzień 1</a></li>
-    <li><a href="dzien-2.html"><span class="nav__ikona" aria-hidden="true">2</span>Dzień 2</a></li>
-    <li><a href="dzien-3.html"><span class="nav__ikona" aria-hidden="true">3</span>Dzień 3</a></li>
-    <li><a href="dzien-4.html"><span class="nav__ikona" aria-hidden="true">4</span>Dzień 4</a></li>
-    <li><a href="praktyczne.html"><span class="nav__ikona" aria-hidden="true">i</span>Info</a></li>
+    <li><a href="index.html" aria-current="page"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#dom"/></svg>Start</a></li>
+    <li><a href="dzien-1.html"><span class="nr">1</span>Dzień</a></li>
+    <li><a href="dzien-2.html"><span class="nr">2</span>Dzień</a></li>
+    <li><a href="dzien-3.html"><span class="nr">3</span>Dzień</a></li>
+    <li><a href="dzien-4.html"><span class="nr">4</span>Dzień</a></li>
+    <li><a href="praktyczne.html"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#info"/></svg>Info</a></li>
   </ul>
 </nav>
 

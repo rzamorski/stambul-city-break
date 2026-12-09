@@ -52,7 +52,9 @@ const WYJAZD = { start: null, dni: 4 };
 
   // Zakres dat w nagłówkach
   elDaty.forEach(el => {
-    el.textContent = fmtKrotki.format(start).replace(/\.$/, "") + " – " + fmtDlugi.format(koniec);
+    el.textContent = fmtDlugi.formatRange
+      ? fmtDlugi.formatRange(start, koniec)
+      : fmtDlugi.format(start) + " – " + fmtDlugi.format(koniec);
   });
 
   // Data przy każdym dniu: elementy z atrybutem data-data-dnia="1".."4"
@@ -64,30 +66,31 @@ const WYJAZD = { start: null, dni: 4 };
   const roznica = Math.round((dzis - start) / DZIEN_MS); // 0 = dzień 1
   const nrDzis = roznica + 1;
 
+  // Podświetl bieżący dzień w dolnej nawigacji (na każdej stronie)
+  if (roznica >= 0 && nrDzis <= WYJAZD.dni) {
+    const link = document.querySelector('.nav a[href="dzien-' + nrDzis + '.html"]');
+    if (link) link.classList.add("dzis-nav");
+  }
+
   if (!elStatus) return;
   const tekst = elStatus.querySelector("[data-status-tekst]");
-  const ikona = elStatus.querySelector("[data-status-ikona]");
+  const ikona = elStatus.querySelector("[data-status-ikona] use");
+  const ustawIkone = id => { if (ikona) ikona.setAttribute("href", "img/ikony.svg#" + id); };
 
   if (roznica < 0) {
     const ile = -roznica;
-    ikona.textContent = "✈️";
+    ustawIkone("samolot");
     tekst.textContent = ile === 1 ? "Wylatujemy jutro!" : "Do wyjazdu: " + ile + " " + dniOdmiana(ile);
   } else if (nrDzis <= WYJAZD.dni) {
-    ikona.textContent = "📍";
+    ustawIkone("pinezka");
     tekst.textContent = "Dziś jest dzień " + nrDzis + " z " + WYJAZD.dni;
     const karta = document.querySelector('[data-dzien="' + nrDzis + '"]');
     if (karta) {
       karta.classList.add("dzis");
-      karta.setAttribute("aria-label", (karta.textContent || "").trim().replace(/\s+/g, " ") + " (dziś)");
-      if (window.scrollY < 10) {
-        karta.scrollIntoView({ block: "center", behavior: "smooth" });
-      }
+      karta.setAttribute("aria-label", (karta.textContent || "").trim().replace(/s+/g, " ") + " (dziś)");
     }
-    // Podświetl też dzień w dolnej nawigacji
-    const link = document.querySelector('.nav a[href="dzien-' + nrDzis + '.html"] .nav__ikona');
-    if (link) link.style.outline = "2px solid var(--gold)";
   } else {
-    ikona.textContent = "🌙";
+    ustawIkone("kalendarz");
     tekst.textContent = "Wyjazd za nami. Dzięki za wspólne dni!";
   }
   elStatus.hidden = false;

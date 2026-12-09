@@ -4,104 +4,144 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#0f2747">
+  <meta name="theme-color" content="#171512">
   <title>Informacje praktyczne · Stambuł</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🕌%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23b4462c'/%3E%3Ctext x='50' y='73' font-size='68' text-anchor='middle' font-family='Georgia,serif' fill='white'%3ES%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;600;700;800&amp;display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header class="hero hero--maly">
-  <div class="wrap">
-    <a class="wstecz" href="index.html"><span aria-hidden="true">‹</span> Start</a>
-    <span class="hero__eyebrow">Dla całej grupy</span>
-    <h1>Informacje praktyczne</h1>
-    <p class="hero__lead">Transport, pieniądze, ekipy i to, co warto mieć pod ręką.</p>
+<header class="hero hero--dzien">
+  <img class="hero__foto" src="img/sirkeci-800.webp"
+       srcset="img/sirkeci-800.webp 800w, img/sirkeci-1400.webp 1400w" sizes="100vw"
+       alt="Hala dworca kolejowego Sirkeci" fetchpriority="high">
+  <div class="hero__gora">
+    <a class="pigulka" href="index.html"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#wstecz"/></svg>Start</a>
+  </div>
+  <div class="wrap hero__tresc">
+    <span class="eyebrow">Dla całej grupy</span>
+    <h1>Praktycznie</h1>
+    <p class="hero__lead">Transport, pieniądze, ekipy i&nbsp;to, co warto mieć pod ręką.</p>
   </div>
 </header>
 
 <main class="wrap">
 
-  <!-- Alarm na samej górze: ma być pod kciukiem -->
   <section class="sekcja" id="alarm" aria-labelledby="h-alarm">
-    <h2 id="h-alarm">Numery alarmowe</h2>
+    <div class="sekcja__naglowek">
+      <span class="eyebrow">Najważniejsze</span>
+      <h2 id="h-alarm">W razie czego</h2>
+    </div>
     <a class="alarm" href="tel:112">
       <span class="alarm__nr">112</span>
-      <span><strong>Ogólny numer alarmowy w Turcji</strong><br>Pogotowie, policja, straż pożarna. <span class="weryf">do weryfikacji</span></span>
+      <span class="alarm__opis"><strong>Numer alarmowy w Turcji</strong>Pogotowie, policja, straż pożarna<br><span class="weryf">do weryfikacji</span></span>
+      <span class="alarm__tel" aria-hidden="true"><svg class="i"><use href="img/ikony.svg#telefon"/></svg></span>
     </a>
-    <div class="karta">
-      <h3><span aria-hidden="true">🇵🇱</span> Konsulat RP w Stambule</h3>
+    <div class="blok">
+      <h3><svg class="i" aria-hidden="true"><use href="img/ikony.svg#urzad"/></svg>Konsulat RP w Stambule</h3>
       <p>Dane kontaktowe i telefon dyżurny wpiszemy po sprawdzeniu na stronie gov.pl. <span class="weryf">do uzupełnienia</span></p>
     </div>
   </section>
 
   <section class="sekcja" id="transport" aria-labelledby="h-transport">
-    <h2 id="h-transport">Transport</h2>
-    <div class="karta">
-      <h3><span aria-hidden="true">💳</span> Istanbulkart</h3>
+    <div class="sekcja__naglowek">
+      <span class="eyebrow">Po mieście</span>
+      <h2 id="h-transport">Transport</h2>
+    </div>
+    <div class="blok">
+      <h3><svg class="i" aria-hidden="true"><use href="img/ikony.svg#karta"/></svg>Istanbulkart</h3>
       <p>Karta miejska do tramwaju, metra, autobusów i promów. Jedną kartą może płacić kilka osób (przykłada się ją raz za każdego pasażera). Kupuje się ją i doładowuje w automatach przy przystankach. <span class="weryf">ceny i zasady do weryfikacji</span></p>
     </div>
-    <div class="karta">
-      <h3><span aria-hidden="true">🚋</span> Tramwaj T1</h3>
+    <div class="blok">
+      <h3><svg class="i" aria-hidden="true"><use href="img/ikony.svg#tramwaj"/></svg>Tramwaj T1</h3>
       <p>Najważniejsza linia dla turystów: łączy m.in. Sultanahmet, Eminönü i Kabataş. <span class="weryf">do weryfikacji</span></p>
     </div>
-    <div class="karta">
-      <h3><span aria-hidden="true">⛴️</span> Promy</h3>
+    <div class="blok">
+      <h3><svg class="i" aria-hidden="true"><use href="img/ikony.svg#prom"/></svg>Promy</h3>
       <p>Tani i piękny sposób na przeprawę między Europą a Azją; płaci się Istanbulkartem. <span class="weryf">do weryfikacji</span></p>
     </div>
-    <div class="karta">
-      <h3><span aria-hidden="true">🚕</span> Taksówki</h3>
+    <div class="blok">
+      <h3><svg class="i" aria-hidden="true"><use href="img/ikony.svg#taxi"/></svg>Taksówki</h3>
       <p>Przy 14 osobach to 4 auta, więc często taniej i szybciej wyjdzie transport publiczny. Jeśli taksówka, to najlepiej zamówiona w aplikacji (np. BiTaksi) z ceną z licznika. <span class="weryf">do weryfikacji</span></p>
     </div>
   </section>
 
   <section class="sekcja" id="rezerwacje" aria-labelledby="h-rezerwacje">
-    <h2 id="h-rezerwacje">Rezerwacje</h2>
-    <div class="karta">
-      <p>Tu pojawi się lista tego, co mamy zarezerwowane (np. kolacja, rejs), z godziną i miejscem zbiórki.</p>
-      <p><strong>Bez numerów rezerwacji i nazwisk</strong>: te dane ma organizator.</p>
+    <div class="sekcja__naglowek">
+      <span class="eyebrow">Umówione</span>
+      <h2 id="h-rezerwacje">Rezerwacje</h2>
+    </div>
+    <div class="blok">
+      <h3><svg class="i" aria-hidden="true"><use href="img/ikony.svg#zakladka"/></svg>Lista rezerwacji</h3>
+      <p>Tu pojawi się to, co mamy zarezerwowane (np. kolacja, rejs), z godziną i miejscem zbiórki. Bez numerów rezerwacji i nazwisk: te dane ma organizator.</p>
     </div>
   </section>
 
   <section class="sekcja" id="ekipy" aria-labelledby="h-ekipy">
-    <h2 id="h-ekipy">Podział na ekipy</h2>
-    <p class="sekcja__opis">14 osób to dużo na wąskie uliczki i małe knajpki. Dzielimy się na mniejsze grupy i spotykamy w ustalonych punktach.</p>
-    <div class="karta">
-      <ul>
-        <li><strong>Ekipa A</strong>: do ustalenia</li>
-        <li><strong>Ekipa B</strong>: do ustalenia</li>
-        <li><strong>Ekipa C</strong>: do ustalenia</li>
-      </ul>
-      <p>Kontakt w ekipie: przez nasz czat grupowy (numery telefonów nie trafiają na stronę).</p>
+    <div class="sekcja__naglowek">
+      <span class="eyebrow">14 osób</span>
+      <h2 id="h-ekipy">Ekipy</h2>
     </div>
+    <p class="opis">Czternaście osób to dużo na wąskie uliczki i małe knajpki. Dzielimy się na mniejsze grupy i spotykamy w ustalonych punktach.</p>
+    <ul class="ekipy">
+      <li><strong>A</strong><span>do ustalenia</span></li>
+      <li><strong>B</strong><span>do ustalenia</span></li>
+      <li><strong>C</strong><span>do ustalenia</span></li>
+    </ul>
+    <p class="opis">Kontakt w ekipie: przez nasz czat grupowy (numery telefonów nie trafiają na stronę).</p>
   </section>
 
   <section class="sekcja" id="pieniadze" aria-labelledby="h-pieniadze">
-    <h2 id="h-pieniadze">Pieniądze</h2>
-    <div class="karta">
-      <h3><span aria-hidden="true">💵</span> Waluta</h3>
+    <div class="sekcja__naglowek">
+      <span class="eyebrow">Lira turecka</span>
+      <h2 id="h-pieniadze">Pieniądze</h2>
+    </div>
+    <div class="blok">
+      <h3><svg class="i" aria-hidden="true"><use href="img/ikony.svg#banknot"/></svg>Waluta</h3>
       <p>Lira turecka (TRY). Kartą zapłacisz w większości miejsc, gotówka przydaje się na bazarach i w małych lokalach. Wybieraj płatność w lirach, nie w złotówkach (przeliczenie przez terminal jest zwykle mniej korzystne). <span class="weryf">kurs do weryfikacji</span></p>
     </div>
-    <div class="karta">
-      <h3><span aria-hidden="true">🙂</span> Napiwki</h3>
+    <div class="blok">
+      <h3><svg class="i" aria-hidden="true"><use href="img/ikony.svg#monety"/></svg>Napiwki</h3>
       <p>W restauracjach zwyczajowo ok. 5–10%, jeśli obsługa nie jest wliczona w rachunek. <span class="weryf">do weryfikacji</span></p>
     </div>
   </section>
 
-  <p class="stopka">Strona tylko dla naszej grupy. Prosimy nie udostępniać dalej.</p>
+  <section class="sekcja" id="zdjecia" aria-labelledby="h-zdjecia">
+    <div class="sekcja__naglowek">
+      <span class="eyebrow">Podziękowania</span>
+      <h2 id="h-zdjecia">Zdjęcia</h2>
+    </div>
+    <p class="opis">Wszystkie zdjęcia pochodzą z Wikimedia Commons; zostały pomniejszone i przycięte.</p>
+    <ul class="zrodla">
+      <li><a href="https://commons.wikimedia.org/wiki/File:Mezquita_de_Solim%C3%A1n,_Estambul,_Turqu%C3%ADa,_2024-09-28,_DD_147-149_HDR.jpg" rel="noopener">Meczet Sulejmana</a>: Diego Delso, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Cuerno_de_Oro,_Estambul,_Turqu%C3%ADa,_2024-09-28,_DD_141-143_HDR.jpg" rel="noopener">Złoty Róg</a>: Diego Delso, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Mezquita_Azul,_Estambul,_Turqu%C3%ADa,_2024-09-30,_DD_48-50_HDR.jpg" rel="noopener">Błękitny Meczet</a>: Diego Delso, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg" rel="noopener">Hagia Sophia</a>: Arild Vågen, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Karak%C3%B6y_Mars_2013_02.jpg" rel="noopener">Karaköy</a>: Arild Vågen, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Istanbul_asv2020-02_img19_Topkap%C4%B1_Palace.jpg" rel="noopener">Pałac Topkapı</a>: A.Savin, <a href="http://artlibre.org/licence/lal/en" rel="noopener">Free Art License</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Istanbul_asv2020-02_img62_Ortak%C3%B6y_Mosque.jpg" rel="noopener">Meczet Ortaköy</a>: A.Savin, <a href="http://artlibre.org/licence/lal/en" rel="noopener">Free Art License</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Istanbul_asv2020-02_img12_Sirkeci_Terminal.jpg" rel="noopener">Dworzec Sirkeci</a>: A.Savin, <a href="http://artlibre.org/licence/lal/en" rel="noopener">Free Art License</a></li>
+    </ul>
+    <p class="opis">Ikony na wzór zestawu Lucide (licencja ISC).</p>
+  </section>
+
+  <footer class="stopka">
+    <span class="serif">İyi yolculuklar!</span>
+    Strona tylko dla naszej grupy, prosimy nie udostępniać dalej.
+  </footer>
 </main>
 
 <nav class="nav" aria-label="Nawigacja">
   <ul>
-    <li><a href="index.html"><span class="nav__ikona" aria-hidden="true">⌂</span>Start</a></li>
-    <li><a href="dzien-1.html"><span class="nav__ikona" aria-hidden="true">1</span>Dzień 1</a></li>
-    <li><a href="dzien-2.html"><span class="nav__ikona" aria-hidden="true">2</span>Dzień 2</a></li>
-    <li><a href="dzien-3.html"><span class="nav__ikona" aria-hidden="true">3</span>Dzień 3</a></li>
-    <li><a href="dzien-4.html"><span class="nav__ikona" aria-hidden="true">4</span>Dzień 4</a></li>
-    <li><a href="praktyczne.html" aria-current="page"><span class="nav__ikona" aria-hidden="true">i</span>Info</a></li>
+    <li><a href="index.html"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#dom"/></svg>Start</a></li>
+    <li><a href="dzien-1.html"><span class="nr">1</span>Dzień</a></li>
+    <li><a href="dzien-2.html"><span class="nr">2</span>Dzień</a></li>
+    <li><a href="dzien-3.html"><span class="nr">3</span>Dzień</a></li>
+    <li><a href="dzien-4.html"><span class="nr">4</span>Dzień</a></li>
+    <li><a href="praktyczne.html" aria-current="page"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#info"/></svg>Info</a></li>
   </ul>
 </nav>
 

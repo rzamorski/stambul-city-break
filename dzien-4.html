@@ -4,48 +4,69 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#0f2747">
+  <meta name="theme-color" content="#171512">
   <title>Dzień 4 · Stambuł</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🕌%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23b4462c'/%3E%3Ctext x='50' y='73' font-size='68' text-anchor='middle' font-family='Georgia,serif' fill='white'%3ES%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;600;700;800&amp;display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header class="hero hero--maly">
-  <div class="wrap">
-    <a class="wstecz" href="index.html"><span aria-hidden="true">‹</span> Wszystkie dni</a>
-    <span class="hero__eyebrow">Dzień 4 <span data-data-dnia="4" data-prefix="· "></span></span>
-    <h1>Plan w przygotowaniu</h1>
-    <p class="hero__lead">Trasa tego dnia pojawi się tu wkrótce.</p>
+<header class="hero hero--dzien">
+  <img class="hero__foto" src="img/karakoy-800.webp"
+       srcset="img/karakoy-800.webp 800w, img/karakoy-1400.webp 1400w" sizes="100vw"
+       alt="Nabrzeże dzielnicy Karaköy" fetchpriority="high">
+  <div class="hero__gora">
+    <a class="pigulka" href="index.html"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#wstecz"/></svg>Wszystkie dni</a>
+    <span data-data-dnia="4"></span>
+  </div>
+  <div class="wrap hero__tresc">
+    <span class="eyebrow">Dzień 04</span>
+    <h1>Wkrótce</h1>
+    <p class="hero__lead">Trasa tego dnia pojawi się tu, gdy plan będzie gotowy.</p>
   </div>
 </header>
 
 <main class="wrap">
 
   <div class="pusto">
-    <span class="pusto__ikona" aria-hidden="true">🧭</span>
-    <p><strong>Jeszcze nic tu nie ma.</strong><br>Miejsca na dzień 4 dodamy, gdy plan będzie gotowy.</p>
+    <p>Jeszcze nic tu nie ma.</p>
+    <small>Miejsca na dzień 4 dodamy razem z opisami, mapą i polecajkami jedzenia.</small>
+    <div class="para">
+      <a class="btn btn--obrys" href="dzien-3.html"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#wstecz"/></svg> Dzień 3</a>
+      <a class="btn" href="index.html">Wszystkie dni</a>
+    </div>
   </div>
 
-  <div class="przyciski">
-    <a class="btn btn--jasny" href="dzien-3.html"><span aria-hidden="true">‹</span> Dzień 3</a>
-    <a class="btn btn--jasny" href="praktyczne.html">Informacje praktyczne <span aria-hidden="true">›</span></a>
-  </div>
+  <section class="nastepny" aria-label="Dalej">
+    <span class="eyebrow">Następnie</span>
+    <a class="dzien dzien--szeroki" href="praktyczne.html">
+      <img src="img/sirkeci-800.webp" alt="Hala dworca kolejowego Sirkeci" loading="lazy" width="800" height="533">
+      
+      <span class="dzien__dol">
+        <span class="dzien__tytul">Informacje praktyczne</span>
+        <span class="dzien__info">Transport, pieniądze, ekipy
+          <span class="dzien__strzalka" aria-hidden="true"><svg class="i"><use href="img/ikony.svg#strzalka"/></svg></span>
+        </span>
+      </span>
+    </a>
+  </section>
 
-  <p class="stopka">Godziny i ceny oznaczone „do weryfikacji” sprawdź przed wyjściem.</p>
+  <footer class="stopka">
+    <a href="praktyczne.html#zdjecia">Zdjęcia: Wikimedia Commons, autorzy i licencje</a>
+  </footer>
 </main>
 
 <nav class="nav" aria-label="Nawigacja">
   <ul>
-    <li><a href="index.html"><span class="nav__ikona" aria-hidden="true">⌂</span>Start</a></li>
-    <li><a href="dzien-1.html"><span class="nav__ikona" aria-hidden="true">1</span>Dzień 1</a></li>
-    <li><a href="dzien-2.html"><span class="nav__ikona" aria-hidden="true">2</span>Dzień 2</a></li>
-    <li><a href="dzien-3.html"><span class="nav__ikona" aria-hidden="true">3</span>Dzień 3</a></li>
-    <li><a href="dzien-4.html" aria-current="page"><span class="nav__ikona" aria-hidden="true">4</span>Dzień 4</a></li>
-    <li><a href="praktyczne.html"><span class="nav__ikona" aria-hidden="true">i</span>Info</a></li>
+    <li><a href="index.html"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#dom"/></svg>Start</a></li>
+    <li><a href="dzien-1.html"><span class="nr">1</span>Dzień</a></li>
+    <li><a href="dzien-2.html"><span class="nr">2</span>Dzień</a></li>
+    <li><a href="dzien-3.html"><span class="nr">3</span>Dzień</a></li>
+    <li><a href="dzien-4.html" aria-current="page"><span class="nr">4</span>Dzień</a></li>
+    <li><a href="praktyczne.html"><svg class="i" aria-hidden="true"><use href="img/ikony.svg#info"/></svg>Info</a></li>
   </ul>
 </nav>
 

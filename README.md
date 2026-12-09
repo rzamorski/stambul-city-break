@@ -13,7 +13,7 @@ Czysty HTML, CSS i odrobina JavaScriptu: bez frameworków i bez budowania.
 | `tresc/` | Teksty źródłowe w Markdownie: **źródło prawdy** |
 | `css/style.css` | Wygląd (kolory, jasny i ciemny motyw) |
 | `js/main.js` | Daty wyjazdu i tryb „Dziś” |
-| `img/` | Zdjęcia (WebP, maks. ok. 200 KB, każde z `alt`) |
+| `img/` | Zdjęcia z Wikimedia Commons (WebP, maks. ok. 200 KB, każde z `alt`; autorzy i licencje w `praktyczne.html#zdjecia`) oraz ikony `ikony.svg` |
 | `_headers`, `robots.txt` | Blokada indeksowania przez wyszukiwarki |
 
 ## Jak zmienić treść
