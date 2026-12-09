@@ -31,7 +31,8 @@ Odbiorcy: znajomi z grupy, którzy będą otwierać ją głównie na telefonie, 
 
 ## Styl
 - Ton: życzliwy, rzeczowy, bez zbędnego patosu
-- Opisy miejsc: 3–5 zdań, historia: 12–30 zdania
+- Opisy miejsc: 3–5 zdań
+- Historia: 20–30 zdań tylko dla kluczowych zabytków historycznych miasta (np. Hagia Sophia, Topkapı, Wielki Bazar); dla mniejszych miejsc 2–5 zdań
 - Jedna konwencja nazw: polskie nazwy z oryginałem tureckim w nawiasie (np. Hagia Sophia (Ayasofya))
 
 ## Git

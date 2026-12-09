@@ -26,7 +26,7 @@ Pliki w tym katalogu są **źródłem prawdy**. Najpierw zmieniamy tekst tutaj, 
 3–5 zdań: co to jest i dlaczego warto.
 
 ### Historia
-Krótka historia miejsca.
+Kluczowe zabytki: 20–30 zdań w kilku akapitach. Mniejsze miejsca: 2–5 zdań.
 ```
 
 ## Zasady
