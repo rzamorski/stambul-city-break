@@ -80,14 +80,21 @@ const WYJAZD = { start: "2027-04-15", dni: 4 };
   if (roznica < 0) {
     const ile = -roznica;
     ustawIkone("samolot");
-    tekst.textContent = ile === 1 ? "Wylatujemy jutro!" : "Do wyjazdu: " + ile + " " + dniOdmiana(ile);
+    if (ile === 1) {
+      tekst.textContent = "Wylatujemy jutro!";
+    } else {
+      const liczba = document.createElement("span");
+      liczba.className = "status__liczba";
+      liczba.textContent = ile;
+      tekst.replaceChildren(liczba, " " + dniOdmiana(ile) + " do wyjazdu");
+    }
   } else if (nrDzis <= WYJAZD.dni) {
     ustawIkone("pinezka");
     tekst.textContent = "Dziś jest dzień " + nrDzis + " z " + WYJAZD.dni;
     const karta = document.querySelector('[data-dzien="' + nrDzis + '"]');
     if (karta) {
       karta.classList.add("dzis");
-      karta.setAttribute("aria-label", (karta.textContent || "").trim().replace(/s+/g, " ") + " (dziś)");
+      karta.setAttribute("aria-label", (karta.textContent || "").trim().replace(/\s+/g, " ") + " (dziś)");
     }
   } else {
     ustawIkone("kalendarz");

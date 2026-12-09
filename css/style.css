@@ -617,3 +617,17 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 .status__tekst strong { display: block; font-weight: 700; }
 .status__tekst span { display: block; font-size: .88rem; color: rgba(255, 255, 255, .82); }
 .status__strz { flex: 0 0 auto; }
+
+/* Odliczanie na stronie głównej: ten sam kształt co karta hotelu, ale w ciepłym kolorze akcentu */
+.status--odliczanie {
+  background: linear-gradient(120deg, rgba(180, 70, 44, .82), rgba(180, 70, 44, .5));
+  border-color: rgba(255, 217, 168, .45);
+}
+.status--odliczanie [data-status-ikona] {
+  display: grid; place-items: center; flex: 0 0 auto;
+  width: 40px; height: 40px; border-radius: 50%;
+  background: #ffd9a8;
+}
+.status--odliczanie [data-status-ikona] .i { color: #b4462c; }
+.status--odliczanie [data-status-tekst] { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.status__liczba { font-family: var(--serif); font-size: 2.3rem; font-weight: 400; line-height: .9; }
