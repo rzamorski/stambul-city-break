@@ -610,3 +610,10 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
   text-decoration: none;
 }
 .do-planu__ik { width: 16px; height: 16px; transform: rotate(180deg); }
+
+/* Hotel na stronie głównej, nad odliczaniem */
+.status--hotel { margin: 0 0 10px; color: #fff; text-decoration: none; font-weight: 400; }
+.status__tekst { flex: 1; min-width: 0; line-height: 1.3; }
+.status__tekst strong { display: block; font-weight: 700; }
+.status__tekst span { display: block; font-size: .88rem; color: rgba(255, 255, 255, .82); }
+.status__strz { flex: 0 0 auto; }
