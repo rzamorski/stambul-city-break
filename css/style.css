@@ -153,6 +153,8 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
   max-width: 24ch; margin: 0 0 22px;
   color: rgba(255, 255, 255, .92);
 }
+/* Strona główna: krótki slogan w jednej linii */
+.hero:not(.hero--dzien) .hero__lead { max-width: none; }
 
 .hero__meta {
   display: flex; flex-wrap: wrap; gap: 8px;
@@ -620,7 +622,7 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 
 /* Odliczanie na stronie głównej: ten sam kształt co karta hotelu, ale w ciepłym kolorze akcentu */
 .status--odliczanie {
-  background: linear-gradient(120deg, rgba(180, 70, 44, .34), rgba(180, 70, 44, .14));
+  background: linear-gradient(120deg, rgba(180, 70, 44, .24), rgba(180, 70, 44, .08));
   border-color: rgba(255, 217, 168, .32);
 }
 .status--odliczanie [data-status-ikona] {
