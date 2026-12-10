@@ -28,10 +28,6 @@ Stan na: 12.2026. Harmonogram, bilety i zachody słońca są w `plan.md`.
 - Stoliki dla 13 osób: Al Kaşık (czwartek), taras na zachód słońca, obiad w sobotę
 - BEZ numerów rezerwacji i nazwisk
 
-## Podział na ekipy
-- Ekipa A / B: do ustalenia (tylko nazwy ekip, bez telefonów)
-- Kontakt: czat grupowy
-
 ## Pieniądze
 - **Waluta**: lira turecka (TL), orientacyjnie 1 € ≈ 50 TL; karta w większości miejsc, gotówka na bazary; płać w lirach, nie w PLN [kurs do weryfikacji]
 - **Napiwki**: ok. 5–10% w restauracjach, jeśli obsługa nie jest wliczona [do weryfikacji]

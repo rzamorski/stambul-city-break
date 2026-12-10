@@ -6,7 +6,7 @@ Pliki w tym katalogu są **źródłem prawdy**. Najpierw zmieniamy tekst tutaj, 
 |---|---|---|
 | `plan.md` | harmonogram dni (godziny, koszty), lokale, bilety, zachody słońca, sprawy do ustalenia | `dzien-1..4.html`, `jedzenie.html`, `praktyczne.html` |
 | `miejsca.md` | opisy i historia zabytków z harmonogramu | karty miejsc na stronach dni |
-| `praktyczne.md` | transport, pieniądze, ekipy, numery alarmowe | `praktyczne.html` |
+| `praktyczne.md` | transport, pieniądze, numery alarmowe | `praktyczne.html` |
 
 ## Format wpisu w `miejsca.md`
 

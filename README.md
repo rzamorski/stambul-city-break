@@ -10,7 +10,7 @@ Czysty HTML, CSS i odrobina JavaScriptu: bez frameworków i bez budowania.
 | `index.html` | Strona główna: przegląd 4 dni, tryb „Dziś” |
 | `dzien-1.html` … `dzien-4.html` | Plan dnia: miejsca w kolejności zwiedzania |
 | `jedzenie.html` | Lokale z planu: adresy, telefony, oceny, ceny |
-| `praktyczne.html` | Bilety, zachody słońca, transport, ekipy, numery alarmowe, pieniądze |
+| `praktyczne.html` | Bilety, zachody słońca, transport, numery alarmowe, pieniądze |
 | `tresc/` | Teksty źródłowe w Markdownie: **źródło prawdy** |
 | `css/style.css` | Wygląd (kolory, jasny i ciemny motyw) |
 | `js/main.js` | Daty wyjazdu i tryb „Dziś” |

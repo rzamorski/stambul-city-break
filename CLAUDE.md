@@ -7,7 +7,7 @@ Odbiorcy: znajomi z grupy, którzy będą otwierać ją głównie na telefonie, 
 ## Zawartość strony
 - Plan 4 dni, w każdym dniu lista miejsc w kolejności zwiedzania
 - Przy każdym miejscu: krótki opis, krótka historia, polecajki gastronomiczne w pobliżu, konkretne wskazówki (godziny, bilety, dojazd)
-- Sekcja praktyczna dla grupy: transport, rezerwacje, podział na mniejsze ekipy, numery alarmowe, waluta, napiwki
+- Sekcja praktyczna dla grupy: transport, rezerwacje, numery alarmowe, waluta, napiwki
 - Strona w całości po polsku
 
 ## Stos technologiczny
